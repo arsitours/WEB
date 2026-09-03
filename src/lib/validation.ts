@@ -61,3 +61,9 @@ export const umrahInquirySchema = inquirySchema.extend({
 });
 
 export type UmrahInquiryInput = z.infer<typeof umrahInquirySchema>;
+
+export const enquirySchema = inquirySchema;
+export type EnquiryInput = InquiryInput;
+
+export const umrahEnquirySchema = umrahInquirySchema;
+export type UmrahEnquiryInput = UmrahInquiryInput;
