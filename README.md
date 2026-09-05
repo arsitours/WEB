@@ -436,3 +436,4 @@ npx tsc --noEmit  # typecheck
 `scripts/generate-placeholders.mjs` regenerates the placeholder artwork and the
 favicon set. It only needs re-running if the brand colours change.
  
+test access
