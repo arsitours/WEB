@@ -44,7 +44,7 @@ export function BrochureStrip() {
                   </span>
                   <span className="mt-0.5 block text-sm text-ink-500">
                     {brochure.available
-                      ? `PDF${brochure.pageCount ? `, ${brochure.pageCount} pages` : ""}${
+                      ? `${brochure.format ?? "PDF"}${brochure.pageCount ? `, ${brochure.pageCount} pages` : ""}${
                           brochure.fileSize ? `, ${brochure.fileSize}` : ""
                         }`
                       : "Available on request"}

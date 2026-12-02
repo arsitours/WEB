@@ -76,7 +76,7 @@ export default function BrochuresPage() {
                     <p className="mt-4 text-sm text-ink-500">
                       {brochure.available
                         ? [
-                            "PDF",
+                            brochure.format ?? "PDF",
                             brochure.pageCount ? `${brochure.pageCount} pages` : null,
                             brochure.fileSize,
                           ]
@@ -87,16 +87,27 @@ export default function BrochuresPage() {
 
                     <div className="mt-5">
                       {brochure.available ? (
-                        <Button
-                          href={brochure.file}
-                          download
-                          variant="primary"
-                          size="sm"
-                          className="w-full"
-                        >
-                          <DownloadIcon className="size-4.5" />
-                          Download
-                        </Button>
+                        <div className="flex gap-3">
+                          <Button
+                            href={brochure.file}
+                            external
+                            variant="outline"
+                            size="sm"
+                            className="flex-1"
+                          >
+                            View
+                          </Button>
+                          <Button
+                            href={brochure.file}
+                            download
+                            variant="primary"
+                            size="sm"
+                            className="flex-1"
+                          >
+                            <DownloadIcon className="size-4.5" />
+                            Download
+                          </Button>
+                        </div>
                       ) : (
                         <Button
                           href={whatsappLink(

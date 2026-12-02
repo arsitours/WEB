@@ -13,6 +13,40 @@ import type { Brochure } from "./types";
 
 export const brochures: Brochure[] = [
   {
+    slug: "china-2027",
+    title: "10-Day Best of China Tour 2027, Full Brochure",
+    file: "/guides/ars-itours-china-2027-brochure.pdf",
+    cover: "/guides/covers/china-2027-brochure.jpg",
+    fileSize: "98 KB",
+    pageCount: 4,
+    available: true,
+    description:
+      "Beijing, Xi'an, Guilin and Shanghai, 26 March to 4 April 2027. Day-by-day itinerary, hotels, inclusions, pricing and registration details.",
+  },
+  {
+    slug: "china-2027-flyer",
+    title: "Best of China Tour 2027, Flyer",
+    file: "/guides/ars-itours-china-2027-flyer.jpg",
+    cover: "/guides/covers/china-2027-flyer.jpg",
+    format: "JPG",
+    fileSize: "758 KB",
+    available: true,
+    description:
+      "A one-page summary of the March 2027 China departure, dates, price and highlights, easy to share by WhatsApp.",
+  },
+  {
+    slug: "china-2027-flyer-full",
+    title: "Best of China Tour 2027, Illustrated Itinerary",
+    file: "/guides/ars-itours-china-2027-flyer-full.png",
+    cover: "/guides/covers/china-2027-flyer-full.jpg",
+    format: "PNG",
+    fileSize: "2.5 MB",
+    pageCount: 4,
+    available: true,
+    description:
+      "The full illustrated four-page flyer on a single sheet, itinerary, price inclusions, tipping policy and contact details.",
+  },
+  {
     slug: "morocco-spain-2026",
     title: "Morocco, Andalusia & Madrid 2026",
     file: "/guides/ars-itours-morocco-spain-2026.pdf",

@@ -881,6 +881,7 @@ export const tours: Tour[] = [
     pricing: {
       note: "Private tours are quoted to your dates and group size. Tell us when you would like to travel and how many are coming, and we will send a full costing.",
     },
+    brochureSlug: "china-2027",
   } /* ---------------------------------------------------------------- */,
   /* 7. Balkans                                                         */
   /* ---------------------------------------------------------------- */

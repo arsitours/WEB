@@ -108,6 +108,8 @@ export interface Brochure {
   /** Human-readable, e.g. "2.1 MB". */
   fileSize?: string;
   pageCount?: number;
+  /** File format shown to visitors. Defaults to "PDF" when omitted. */
+  format?: "PDF" | "JPG" | "PNG";
   /** False when the client has not yet supplied the PDF. */
   available: boolean;
   description: string;
